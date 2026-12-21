@@ -12,4 +12,4 @@ A reroute starts from the car's current position on the display. If the car was 
 
 The same idea applies to milestones. If traffic pushes the ETA from 28 minutes to 40 and it drops below 30 again, the iPad only celebrates once. The car stops at 99% until someone confirms arrival on the phone.
 
-I tested these cases with simulated routes in Swift. Longer drives with the phone locked and the devices reconnecting are still on my field test list.
+I used simulated routes to validate detours, changing arrival estimates, and milestone behavior during development. I’ve since used Roadtrip Buddy on a five-hour road trip, with the iPhone tracking the journey and the iPad displaying our progress from start to finish.
