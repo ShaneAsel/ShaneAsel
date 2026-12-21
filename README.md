@@ -14,7 +14,7 @@ The platform includes workout programming, live training sessions, progression t
   <a href="./assets/reps/iphone-home.webp"><img src="./assets/reps/iphone-home.webp" width="32%" alt="Home with a Prime score of 86 and the scheduled Push workout"></a>
 </p>
 
-[Reps 1.2.2 preview · iPhone and iPad screenshots](./reps.md#screenshots)
+[Reps 1.2.2 preview · View all eight iPhone screenshots](./reps.md#screenshots)
 
 A significant portion of the engineering lives underneath the interface.
 
