@@ -38,6 +38,13 @@ The implementation includes context-dependent tool availability, structured obse
 
 [![RepairBench diagnostic workspace](https://raw.githubusercontent.com/ShaneAsel/repairbench/main/docs/workbench.png)](https://shaneasel.github.io/repairbench/#/demo/y-axis)
 
+## Engineering notes
+
+- [SoftCut · When an AI video editor should refuse to undo a cut](./softcut.md) — How I handle interrupted writes and protect manual edits made after an agent changes a timeline.
+- [Public Folder](https://agents.asel.one/) · [What one agent should know about another agent's answer](./public-folder.md) — How I pass sources, confidence and uncertainty between agents over REST and MCP.
+- [Harbor · Why “bicycle” found “motorcycle maintenance” and missed “cycling routes”](./harbor.md) — A small experiment with on-device search and the limits of tuning a similarity threshold.
+- [Roadtrip Buddy · Why the car on the iPad never drives backward](./roadtrip-buddy.md) — How a paired iPhone and iPad handle detours, changing arrival times and milestones that should only happen once.
+
 ## Other projects
 
 ### [Patreon Theater](https://github.com/ShaneAsel/patreon-theater)
