@@ -1,6 +1,6 @@
 # Why the car on the iPad never drives backward
 
-I built Roadtrip Buddy to give kids a way to see how much of a drive is left. An iPhone handles GPS and routing. A paired iPad shows a little car moving toward a finish flag. The two devices exchange trip updates over a local connection.
+I built Roadtrip Buddy to give my kids a way to see how much of a drive is left. An iPhone handles GPS and routing. A paired iPad shows a little car moving toward a finish flag. The two devices exchange trip updates over a local connection.
 
 The interesting design decision was what to do when the route gets longer. If we're halfway there and take a detour, the arrival time should move back. Should the car drive backward too?
 
