@@ -1,25 +1,73 @@
-I build iPhone apps, Mac utilities and browser tools in Swift and TypeScript.
+I build software across iOS, macOS, the web, and AI infrastructure. Most of my work lives in private repositories, but I've put together a few things here that show how I approach building software.
+
+I'm particularly interested in distributed systems, native applications, developer tooling, and the intersection of AI and traditional software engineering.
 
 ## Reps
 
-I built and shipped [My Reps for iPhone](https://apps.apple.com/us/app/my-reps/id6762822537), from the SwiftUI workout logger to the TypeScript backend on Firebase. Lifters can train offline, log sets from the Lock Screen and compare their training with recovery data from Apple Health.
+[My Reps](https://apps.apple.com/us/app/my-reps/id6762822537) is a fitness platform I designed, built, and shipped for iOS. It's the largest independent software project I've taken on, spanning everything from the native application and local persistence layer to the cloud infrastructure and social backend.
 
-What if the phone delivers the same “complete set” action twice? I test that by replaying the tap ten seconds into a 90-second rest. The next set stays empty and the clock still has 80 seconds left.
+The platform includes workout programming, live training sessions, progression tracking, nutrition logging, recovery analytics, wearable integrations, and social workout sharing.
 
-[How Reps handles duplicate taps, offline sync and workout privacy](./reps.md)
+A significant portion of the engineering lives underneath the interface.
+
+- **Offline-first architecture.** Workouts are persisted locally with SwiftData and synchronized with Firestore when connectivity returns. The sync engine handles interrupted uploads, concurrent edits, and growing training histories.
+- **Workout lifecycle management.** Active sessions survive backgrounding, device locks, and unexpected termination. Live Activities and App Intents allow users to interact with workouts directly from the Lock Screen and Dynamic Island.
+- **Health and wearable integrations.** HealthKit, Bluetooth heart-rate monitors, and Oura provide data for on-device recovery calculations and longitudinal training analysis.
+- **Backend infrastructure.** TypeScript Cloud Functions handle social interactions, workout publishing, notifications, and account-level operations.
+- **Data integrity and privacy.** Workout persistence, synchronization, and social publishing have separate responsibilities. A failed upload shouldn't cost someone their workout, and a successful sync shouldn't override their privacy preferences.
+
+One of the more interesting challenges has been maintaining consistency across the local database, background processes, Lock Screen interactions, and cloud services, each of which can operate independently and fail at different points.
+
+The application is closed source, but I've documented several of the architectural decisions and tradeoffs behind it.
+
+[App Store](https://apps.apple.com/us/app/my-reps/id6762822537) · [Engineering case study](./reps.md)
 
 ## [RepairBench](https://github.com/ShaneAsel/repairbench)
 
-A 3D printer grinds in one direction. Who gets to say what happened? An AI agent can point at the belt or suggest a check. The person standing at the printer supplies the observation. I wanted that distinction to hold up in the code, even when the agent gets ahead of itself.
+An exploration of how AI agents can interact with software through structured tools and shared application state.
 
-[Try the 3D workbench](https://shaneasel.github.io/repairbench/#/demo/y-axis) · [Read the WebMCP tests](https://github.com/ShaneAsel/repairbench/blob/main/tests/webmcp.test.ts)
+RepairBench gives a person and an AI agent access to the same interactive 3D diagnostic workspace. The agent can inspect components, visualize mechanical movement, propose diagnostic tests, and update hypotheses based on evidence supplied by the user.
 
-[![RepairBench showing a printer, diagnostic timeline and possible causes](https://raw.githubusercontent.com/ShaneAsel/repairbench/main/docs/workbench.png)](https://shaneasel.github.io/repairbench/#/demo/y-axis)
+I built it to explore WebMCP, dynamic tool registration, and the separation of responsibilities between an agent and a human operator.
 
-## A few other things
+The implementation includes context-dependent tool availability, structured observation requests, evidence-backed hypothesis updates, and explicit boundaries around actions that require human input.
 
-- **[Patreon Theater](https://github.com/ShaneAsel/patreon-theater)** puts comments next to the player. You can change the layout halfway through writing a reply and keep your draft. [Chrome Web Store](https://chromewebstore.google.com/detail/patreon-theater/jikfekglhehljnhbblccebbefkcnkcck)
-- **[Slipcover](https://github.com/ShaneAsel/slipcover-studio)** started with a VHS sleeve. It now handles nine formats, including cassette J-cards and CD tray inserts. [Make a cover](https://shaneasel.github.io/slipcover-studio/)
-- **[Wallframe](https://github.com/ShaneAsel/Wallframe)** lets you crop a wallpaper separately for each display. The Mac gets an image rendered to the exact dimensions of each screen.
+**Built with** TypeScript, React, Three.js, Zustand, and WebMCP.
 
-Two smaller Mac utilities live here too. There’s [LongShot](https://github.com/ShaneAsel/LongShot) for full-page screenshots and [StorageBar](https://github.com/ShaneAsel/StorageBar) for checking space on connected drives.
+[Interactive demo](https://shaneasel.github.io/repairbench/#/demo/y-axis) · [WebMCP implementation](https://github.com/ShaneAsel/repairbench/tree/main/src/webmcp) · [Contract tests](https://github.com/ShaneAsel/repairbench/blob/main/tests/webmcp.test.ts)
+
+[![RepairBench diagnostic workspace](https://raw.githubusercontent.com/ShaneAsel/repairbench/main/docs/workbench.png)](https://shaneasel.github.io/repairbench/#/demo/y-axis)
+
+## Other projects
+
+### [Patreon Theater](https://github.com/ShaneAsel/patreon-theater)
+
+A published Chrome extension that introduces theater and cinema viewing modes to Patreon. It works with the existing video player and comment system, preserving playback, navigation, and unsent drafts while dynamically restructuring the page.
+
+[Chrome Web Store](https://chromewebstore.google.com/detail/patreon-theater/jikfekglhehljnhbblccebbefkcnkcck)
+
+### [Slipcover Studio](https://github.com/ShaneAsel/slipcover-studio)
+
+A browser-based design tool for creating printable physical media packaging. Supports nine formats, with dimensionally accurate layouts, configurable artwork, and print-ready exports.
+
+[Open the editor](https://shaneasel.github.io/slipcover-studio/)
+
+### [Wallframe](https://github.com/ShaneAsel/Wallframe)
+
+A native macOS wallpaper utility that handles image cropping and rendering independently for each connected display, accounting for different resolutions and aspect ratios.
+
+### [LongShot](https://github.com/ShaneAsel/LongShot)
+
+A native macOS screenshot utility that captures full-length webpages by coordinating browser automation, viewport scrolling, screen capture, and pixel-level image stitching.
+
+### [StorageBar](https://github.com/ShaneAsel/StorageBar)
+
+A lightweight macOS menu bar application for monitoring storage utilization across internal, removable, and network volumes.
+
+---
+
+## How I work
+
+I use AI extensively throughout my development workflow, particularly for exploring implementations, reviewing changes, building test coverage, and investigating unfamiliar systems.
+
+I'm also interested in building the infrastructure that makes those workflows reliable. Agent tooling, context management, structured tool contracts, evaluation, and human oversight are areas I spend a lot of time thinking about.
