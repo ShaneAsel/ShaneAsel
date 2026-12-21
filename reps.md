@@ -55,3 +55,42 @@ The tradeoff is memory. The ID list grows with the history, but the app can load
 I ran 109 local Swift tests covering workout logging, recovery, personal records and sharing. Separate SwiftData checks used simulated uploads and up to 10,000 synthetic records.
 
 One test cancels a 401-record sync after the first 200. I check the IDs on retry. All 201 remaining records have to arrive, and none of the first 200 can appear twice.
+
+## Screenshots
+
+A preview of Reps 1.2.2 with sample data. The same 185 lb bench press appears in the workout log and on the personal records board.
+
+<p align="center">
+  <a href="./assets/reps/iphone-workout.webp"><img src="./assets/reps/iphone-workout.webp" width="24%" alt="Logging 185 lb for six reps on the bench press, with two of four sets complete"></a>
+  <a href="./assets/reps/iphone-records.webp"><img src="./assets/reps/iphone-records.webp" width="24%" alt="Personal records for bench press, incline press, barbell row and lat pulldown"></a>
+  <a href="./assets/reps/iphone-home.webp"><img src="./assets/reps/iphone-home.webp" width="24%" alt="Home with a Prime score of 86 and the scheduled Push workout"></a>
+  <a href="./assets/reps/iphone-training.webp"><img src="./assets/reps/iphone-training.webp" width="24%" alt="Training planner with scheduled workouts and saved templates"></a>
+</p>
+
+<p align="center">
+  <a href="./assets/reps/iphone-timer.webp"><img src="./assets/reps/iphone-timer.webp" width="24%" alt="A two-minute rest timer counting down between sets"></a>
+  <a href="./assets/reps/iphone-history.webp"><img src="./assets/reps/iphone-history.webp" width="24%" alt="Workout history with filters, training volume and personal records"></a>
+  <a href="./assets/reps/iphone-prime.webp"><img src="./assets/reps/iphone-prime.webp" width="24%" alt="Fourteen days of Prime scores with a daily bar chart"></a>
+  <a href="./assets/reps/iphone-journal.webp"><img src="./assets/reps/iphone-journal.webp" width="24%" alt="Food journal with calories, protein, carbs and fat for the day"></a>
+</p>
+
+<details>
+<summary>View the iPad screenshots</summary>
+
+Reps runs in an iPhone compatibility window on iPad.
+
+<p align="center">
+  <a href="./assets/reps/ipad-workout.webp"><img src="./assets/reps/ipad-workout.webp" width="24%" alt="Logging 185 lb for six reps on the bench press, with two of four sets complete"></a>
+  <a href="./assets/reps/ipad-records.webp"><img src="./assets/reps/ipad-records.webp" width="24%" alt="Personal records for bench press, incline press, barbell row and lat pulldown"></a>
+  <a href="./assets/reps/ipad-home.webp"><img src="./assets/reps/ipad-home.webp" width="24%" alt="Home with a Prime score of 86 and the scheduled Push workout"></a>
+  <a href="./assets/reps/ipad-training.webp"><img src="./assets/reps/ipad-training.webp" width="24%" alt="Training planner with scheduled workouts and saved templates"></a>
+</p>
+
+<p align="center">
+  <a href="./assets/reps/ipad-timer.webp"><img src="./assets/reps/ipad-timer.webp" width="24%" alt="A two-minute rest timer counting down between sets"></a>
+  <a href="./assets/reps/ipad-history.webp"><img src="./assets/reps/ipad-history.webp" width="24%" alt="Workout history with filters, training volume and personal records"></a>
+  <a href="./assets/reps/ipad-prime.webp"><img src="./assets/reps/ipad-prime.webp" width="24%" alt="Fourteen days of Prime scores with a daily bar chart"></a>
+  <a href="./assets/reps/ipad-journal.webp"><img src="./assets/reps/ipad-journal.webp" width="24%" alt="Food journal with calories, protein, carbs and fat for the day"></a>
+</p>
+
+</details>

@@ -8,6 +8,14 @@ I'm particularly interested in distributed systems, native applications, develop
 
 The platform includes workout programming, live training sessions, progression tracking, nutrition logging, recovery analytics, wearable integrations, and social workout sharing.
 
+<p align="center">
+  <a href="./assets/reps/iphone-workout.webp"><img src="./assets/reps/iphone-workout.webp" width="32%" alt="Logging 185 lb for six reps on the bench press, with two of four sets complete"></a>
+  <a href="./assets/reps/iphone-records.webp"><img src="./assets/reps/iphone-records.webp" width="32%" alt="Personal records for bench press, incline press, barbell row and lat pulldown"></a>
+  <a href="./assets/reps/iphone-home.webp"><img src="./assets/reps/iphone-home.webp" width="32%" alt="Home with a Prime score of 86 and the scheduled Push workout"></a>
+</p>
+
+[Reps 1.2.2 preview · iPhone and iPad screenshots](./reps.md#screenshots)
+
 A significant portion of the engineering lives underneath the interface.
 
 - **Offline-first architecture.** Workouts are persisted locally with SwiftData and synchronized with Firestore when connectivity returns. The sync engine handles interrupted uploads, concurrent edits, and growing training histories.
