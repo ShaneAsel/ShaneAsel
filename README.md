@@ -1,4 +1,12 @@
-I build tools with TypeScript and Swift. Some projects start with a small annoyance, like losing my place in a video every time I scroll down to read the comments. Others start with a question about how people and AI agents can work together.
+I build iPhone apps, Mac utilities and browser tools in Swift and TypeScript.
+
+## Reps
+
+I built and shipped [My Reps for iPhone](https://apps.apple.com/us/app/my-reps/id6762822537), from the SwiftUI workout logger to the TypeScript backend on Firebase. Lifters can train offline, log sets from the Lock Screen and compare their training with recovery data from Apple Health.
+
+What if the phone delivers the same “complete set” action twice? I test that by replaying the tap ten seconds into a 90-second rest. The next set stays empty and the clock still has 80 seconds left.
+
+[How Reps handles duplicate taps, offline sync and workout privacy](./reps.md)
 
 ## [RepairBench](https://github.com/ShaneAsel/repairbench)
 
