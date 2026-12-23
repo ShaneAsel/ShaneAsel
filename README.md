@@ -46,13 +46,13 @@ The implementation includes context-dependent tool availability, structured obse
 
 [![RepairBench diagnostic workspace](https://raw.githubusercontent.com/ShaneAsel/repairbench/main/docs/workbench.png)](https://shaneasel.github.io/repairbench/#/demo/y-axis)
 
-## [Last Delivery](https://jump.asel.one/)
+## [Last Delivery](https://github.com/ShaneAsel/last-delivery)
 
 You have ten seconds to draw a ramp. Everyone in the lobby jumps at once, and a truck that barely catches the far side can still tip backward into the gap.
 
 I built the game around a single shared lobby using WebSockets and a Cloudflare Durable Object. Before each round, the server tests 2,048 ramps on a generated course and checks that players can clear it with the phone controls. The server and browser use the same physics to score each jump and show where the truck landed.
 
-[Play Last Delivery](https://jump.asel.one/)
+[Play Last Delivery](https://jump.asel.one/) · [Source code](https://github.com/ShaneAsel/last-delivery) · [Course generator](https://github.com/ShaneAsel/last-delivery/blob/main/generator.js) · [Landing physics](https://github.com/ShaneAsel/last-delivery/blob/main/public/game.js)
 
 [![A yellow truck and ramp alongside other players’ drawings in Last Delivery](./assets/last-delivery.png)](https://jump.asel.one/)
 
