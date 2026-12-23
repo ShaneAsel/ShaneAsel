@@ -46,6 +46,16 @@ The implementation includes context-dependent tool availability, structured obse
 
 [![RepairBench diagnostic workspace](https://raw.githubusercontent.com/ShaneAsel/repairbench/main/docs/workbench.png)](https://shaneasel.github.io/repairbench/#/demo/y-axis)
 
+## [Last Delivery](https://jump.asel.one/)
+
+You have ten seconds to draw a ramp. Everyone in the lobby jumps at once, and a truck that barely catches the far side can still tip backward into the gap.
+
+I built the game around a single shared lobby using WebSockets and a Cloudflare Durable Object. Before each round, the server tests 2,048 ramps on a generated course and checks that players can clear it with the phone controls. The server and browser use the same physics to score each jump and show where the truck landed.
+
+[Play Last Delivery](https://jump.asel.one/)
+
+[![A yellow truck and ramp alongside other players’ drawings in Last Delivery](./assets/last-delivery.png)](https://jump.asel.one/)
+
 ## Engineering notes
 
 - [SoftCut · When an AI video editor should refuse to undo a cut](./softcut.md) — How I handle interrupted writes and protect manual edits made after an agent changes a timeline.
